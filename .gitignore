@@ -1,0 +1,33 @@
+# --- TERRAFORM ---
+# Pasta onde ficam os arquivos de inicialização (muito pesada)
+.terraform/
+
+# Arquivos de estado (CONTÉM SENHAS EM TEXTO PLANO)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Arquivo de trava do provider
+.terraform.lock.hcl
+
+# Arquivos de variáveis que podem conter segredos
+*.tfvars
+*.tfvars.json
+
+# --- CREDENCIAIS DE SERVIÇO ---
+# Ignora arquivos de credenciais específicos (JSON ou YAML)
+serviceaccount*.json
+serviceaccount*.yaml
+
+# --- VARIÁVEIS DE AMBIENTE ---
+# Caso você use arquivos .env para guardar as senhas locais
+.env
+.envrc
+
+# --- LOGS E TEMPORÁRIOS ---
+*.log
+crash.log
+
+# --- SISTEMA OPERACIONAL ---
+.DS_Store
+Thumbs.db
